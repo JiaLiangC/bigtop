@@ -1,0 +1,338 @@
+[
+  {
+    "group": "controller-results",
+    "task": "flinkSmoke",
+    "tests": 2,
+    "passed": 0,
+    "failures": 2,
+    "cases": [
+      {
+        "class": "org.apache.bigtop.itest.hadoop.flink.TestFlink",
+        "case": "testCheckRestfulAPI",
+        "passed": false,
+        "skipped": false
+      },
+      {
+        "class": "org.apache.bigtop.itest.hadoop.flink.TestFlink",
+        "case": "testWordCountBatch",
+        "passed": false,
+        "skipped": false
+      }
+    ]
+  },
+  {
+    "group": "controller-results",
+    "task": "hbaseSmoke",
+    "tests": 1,
+    "passed": 1,
+    "failures": 0,
+    "cases": [
+      {
+        "class": "org.apache.bigtop.itest.hbase.smoke.TestHBaseBalancer",
+        "case": "testBalancer",
+        "passed": true,
+        "skipped": false
+      }
+    ]
+  },
+  {
+    "group": "controller-results",
+    "task": "hdfsSmoke",
+    "tests": 1,
+    "passed": 1,
+    "failures": 0,
+    "cases": [
+      {
+        "class": "org.apache.bigtop.itest.hadoop.hdfs.TestFsck",
+        "case": "testFsckBasic",
+        "passed": true,
+        "skipped": false
+      }
+    ]
+  },
+  {
+    "group": "controller-results",
+    "task": "hiveSmoke",
+    "tests": 1,
+    "passed": 1,
+    "failures": 0,
+    "cases": [
+      {
+        "class": "org.apache.bigtop.itest.hive.TestHiveSmoke",
+        "case": "test",
+        "passed": true,
+        "skipped": false
+      }
+    ]
+  },
+  {
+    "group": "controller-results",
+    "task": "mapreduceSmoke",
+    "tests": 6,
+    "passed": 6,
+    "failures": 0,
+    "cases": [
+      {
+        "class": "org.apache.bigtop.itest.hadoop.mapreduce.TestHadoopExamples",
+        "case": "testMRExample[pi]",
+        "passed": true,
+        "skipped": false
+      },
+      {
+        "class": "org.apache.bigtop.itest.hadoop.mapreduce.TestHadoopExamples",
+        "case": "testMRExample[wordcount]",
+        "passed": true,
+        "skipped": false
+      },
+      {
+        "class": "org.apache.bigtop.itest.hadoop.mapreduce.TestHadoopExamples",
+        "case": "testMRExample[secondarysort]",
+        "passed": true,
+        "skipped": false
+      },
+      {
+        "class": "org.apache.bigtop.itest.hadoop.mapreduce.TestHadoopExamples",
+        "case": "testMRExample[teragen]",
+        "passed": true,
+        "skipped": false
+      },
+      {
+        "class": "org.apache.bigtop.itest.hadoop.mapreduce.TestHadoopExamples",
+        "case": "testMRExample[terasort]",
+        "passed": true,
+        "skipped": false
+      },
+      {
+        "class": "org.apache.bigtop.itest.hadoop.mapreduce.TestHadoopExamples",
+        "case": "testMRExample[teravalidate]",
+        "passed": true,
+        "skipped": false
+      }
+    ]
+  },
+  {
+    "group": "controller-results",
+    "task": "phoenixSmoke",
+    "tests": 1,
+    "passed": 0,
+    "failures": 1,
+    "cases": [
+      {
+        "class": "org.apache.bigtop.itest.phoenix.TestPhoenixSimple",
+        "case": "test",
+        "passed": false,
+        "skipped": false
+      }
+    ]
+  },
+  {
+    "group": "controller-results",
+    "task": "sparkSmoke",
+    "tests": 2,
+    "passed": 0,
+    "failures": 2,
+    "cases": [
+      {
+        "class": "org.apache.bigtop.itest.spark.TestSpark",
+        "case": "testSparkSQL",
+        "passed": false,
+        "skipped": false
+      },
+      {
+        "class": "org.apache.bigtop.itest.spark.TestSpark",
+        "case": "testSparkR",
+        "passed": false,
+        "skipped": false
+      }
+    ]
+  },
+  {
+    "group": "controller-results",
+    "task": "tezSmoke",
+    "tests": 2,
+    "passed": 2,
+    "failures": 0,
+    "cases": [
+      {
+        "class": "TestTezSmoke",
+        "case": "TezWordcountTest",
+        "passed": true,
+        "skipped": false
+      },
+      {
+        "class": "TestTezSmoke",
+        "case": "TezDAGsTest",
+        "passed": true,
+        "skipped": false
+      }
+    ]
+  },
+  {
+    "group": "controller-results",
+    "task": "yarnSmoke",
+    "tests": 3,
+    "passed": 3,
+    "failures": 0,
+    "cases": [
+      {
+        "class": "org.apache.bigtop.itest.hadoop.yarn.TestNode",
+        "case": "testNodeBasic",
+        "passed": true,
+        "skipped": false
+      },
+      {
+        "class": "org.apache.bigtop.itest.hadoop.yarn.TestRmAdmin",
+        "case": "testRmAdminBasic",
+        "passed": true,
+        "skipped": false
+      },
+      {
+        "class": "org.apache.bigtop.itest.hadoop.yarn.TestRmAdmin",
+        "case": "testRmAdminRefreshcommands",
+        "passed": true,
+        "skipped": false
+      }
+    ]
+  },
+  {
+    "group": "controller-results",
+    "task": "zookeeperSmoke",
+    "tests": 1,
+    "passed": 1,
+    "failures": 0,
+    "cases": [
+      {
+        "class": "TestZookeeper",
+        "case": "testZkServerStatus",
+        "passed": true,
+        "skipped": false
+      }
+    ]
+  },
+  {
+    "group": "worker2-results",
+    "task": "alluxioSmoke",
+    "tests": 1,
+    "passed": 0,
+    "failures": 1,
+    "cases": [
+      {
+        "class": "org.apache.bigtop.itest.alluxio.TestAlluxioSmoke",
+        "case": "runTests",
+        "passed": false,
+        "skipped": false
+      }
+    ]
+  },
+  {
+    "group": "worker2-results",
+    "task": "kafkaSmoke",
+    "tests": 3,
+    "passed": 3,
+    "failures": 0,
+    "cases": [
+      {
+        "class": "org.apache.bigtop.itest.kafka.TestKafkaSmoke",
+        "case": "test0CreateTopics",
+        "passed": true,
+        "skipped": false
+      },
+      {
+        "class": "org.apache.bigtop.itest.kafka.TestKafkaSmoke",
+        "case": "test1WriteKafkaTopics",
+        "passed": true,
+        "skipped": false
+      },
+      {
+        "class": "org.apache.bigtop.itest.kafka.TestKafkaSmoke",
+        "case": "test2ReadKafkaTopics",
+        "passed": true,
+        "skipped": false
+      }
+    ]
+  },
+  {
+    "group": "worker2-results",
+    "task": "livySmoke",
+    "tests": 1,
+    "passed": 0,
+    "failures": 1,
+    "cases": [
+      {
+        "class": "org.apache.bigtop.itest.hadoop.livy.TestLivy",
+        "case": "testCheckLivyRestAPIs",
+        "passed": false,
+        "skipped": false
+      }
+    ]
+  },
+  {
+    "group": "worker2-results",
+    "task": "rangerSmoke",
+    "tests": 1,
+    "passed": 0,
+    "failures": 1,
+    "cases": [
+      {
+        "class": "org.apache.bigtop.itest.ranger.TestRangerSmoke",
+        "case": "testServiceDefs",
+        "passed": false,
+        "skipped": false
+      }
+    ]
+  },
+  {
+    "group": "worker3-results",
+    "task": "solrSmoke",
+    "tests": 5,
+    "passed": 5,
+    "failures": 0,
+    "cases": [
+      {
+        "class": "org.apache.bigtop.itest.solr.smoke.TestIndexing",
+        "case": "testSearch",
+        "passed": true,
+        "skipped": false
+      },
+      {
+        "class": "org.apache.bigtop.itest.solr.smoke.TestIndexingSolrJ",
+        "case": "testIndexing",
+        "passed": true,
+        "skipped": false
+      },
+      {
+        "class": "org.apache.bigtop.itest.solr.smoke.TestPing",
+        "case": "testPing",
+        "passed": true,
+        "skipped": false
+      },
+      {
+        "class": "org.apache.bigtop.itest.solr.smoke.TestSimple",
+        "case": "testSearch",
+        "passed": true,
+        "skipped": false
+      },
+      {
+        "class": "org.apache.bigtop.itest.solr.smoke.TestStatistics",
+        "case": "testCache",
+        "passed": true,
+        "skipped": false
+      }
+    ]
+  },
+  {
+    "group": "classic-results",
+    "task": "zookeeperSmoke",
+    "tests": 1,
+    "passed": 1,
+    "failures": 0,
+    "cases": [
+      {
+        "class": "TestZookeeper",
+        "case": "testZkServerStatus",
+        "passed": true,
+        "skipped": false
+      }
+    ]
+  }
+]

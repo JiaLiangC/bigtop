@@ -1,0 +1,812 @@
+[
+  {
+    "package": "alluxio-3-6-0",
+    "version": "2.9.6-1",
+    "architecture": "all",
+    "path": "pool/alluxio-3-6-0_2.9.6-1_all.deb",
+    "sha256": "25669c54ca8385f72fd6e7972c39b80da7a2dbbf5669f1a73cad0f83761af80f",
+    "size": 1637941098,
+    "depends": "bigtop-utils (>= 0.7), adduser, lsb-base, procps"
+  },
+  {
+    "package": "bigtop-jsvc",
+    "version": "1.4.0-1",
+    "architecture": "amd64",
+    "path": "pool/bigtop-jsvc_1.4.0-1_amd64.deb",
+    "sha256": "8e6a55c0c9a164e358ff535585a535f61c9206e446e63b016b73ad54ed53fc4a",
+    "size": 26598,
+    "depends": "bigtop-utils (>= 0.7), libc6 (>= 2.34)"
+  },
+  {
+    "package": "bigtop-groovy",
+    "version": "3.0.25-1",
+    "architecture": "all",
+    "path": "pool/bigtop-groovy_3.0.25-1_all.deb",
+    "sha256": "7404c487b06bd1446799f0bea98d5ea689ccb05e5f0ff6afaf0e5dc146be8768",
+    "size": 7215622,
+    "depends": "bigtop-utils (>= 0.7)"
+  },
+  {
+    "package": "hbase-3-6-0-doc",
+    "version": "2.6.5-1",
+    "architecture": "all",
+    "path": "pool/hbase-3-6-0-doc_2.6.5-1_all.deb",
+    "sha256": "fc95198034016e5729fedf997fe19668662fadd41bbe4795e931c36753ee831d",
+    "size": 4176648,
+    "depends": ""
+  },
+  {
+    "package": "hbase-3-6-0-master",
+    "version": "2.6.5-1",
+    "architecture": "all",
+    "path": "pool/hbase-3-6-0-master_2.6.5-1_all.deb",
+    "sha256": "74aacfd6aca2268003414a98132b6d8cd258944251ebf4b613ed92cb6869908d",
+    "size": 3552,
+    "depends": "hbase-3-6-0 (= 2.6.5-1), lsb-base"
+  },
+  {
+    "package": "hbase-3-6-0-regionserver",
+    "version": "2.6.5-1",
+    "architecture": "all",
+    "path": "pool/hbase-3-6-0-regionserver_2.6.5-1_all.deb",
+    "sha256": "8ee2110964c92350a0991a5c31d353cf17af7b36ed85dbe6bf7db9f83411b368",
+    "size": 5744,
+    "depends": "hbase-3-6-0 (= 2.6.5-1), lsb-base"
+  },
+  {
+    "package": "hbase-3-6-0-rest",
+    "version": "2.6.5-1",
+    "architecture": "all",
+    "path": "pool/hbase-3-6-0-rest_2.6.5-1_all.deb",
+    "sha256": "97d9033f53d6ebd434df6bc23f4b0359b86d82a5e3cbfe80f62338967a80f455",
+    "size": 3486,
+    "depends": "hbase-3-6-0 (= 2.6.5-1), lsb-base"
+  },
+  {
+    "package": "hbase-3-6-0-thrift",
+    "version": "2.6.5-1",
+    "architecture": "all",
+    "path": "pool/hbase-3-6-0-thrift_2.6.5-1_all.deb",
+    "sha256": "dc948a89c0dd5f0e4db6380551eaa69b16e87655ef115e5b0805f16358a72606",
+    "size": 3854,
+    "depends": "hbase-3-6-0 (= 2.6.5-1), lsb-base"
+  },
+  {
+    "package": "hbase-3-6-0",
+    "version": "2.6.5-1",
+    "architecture": "amd64",
+    "path": "pool/hbase-3-6-0_2.6.5-1_amd64.deb",
+    "sha256": "a6f58543aaa8e233da48381578beb31266953a4ae1a0e4fd7d4e53695aaba7d9",
+    "size": 384337634,
+    "depends": "adduser, zookeeper-3-6-0 (>= 3.3.1), hadoop-3-6-0-client, bigtop-utils (>= 0.7)"
+  },
+  {
+    "package": "hive-3-6-0-hbase",
+    "version": "4.0.1-1",
+    "architecture": "all",
+    "path": "pool/hive-3-6-0-hbase_4.0.1-1_all.deb",
+    "sha256": "a4c2f95e173236fe529ad8ec784e9a9b815fe00e5cb3caea6092b6309efaba3d",
+    "size": 116390,
+    "depends": "hive-3-6-0 (= 4.0.1-1), hbase-3-6-0"
+  },
+  {
+    "package": "hive-3-6-0-hcatalog-server",
+    "version": "4.0.1-1",
+    "architecture": "all",
+    "path": "pool/hive-3-6-0-hcatalog-server_4.0.1-1_all.deb",
+    "sha256": "1428af7f0b3fe4bfebd9883e24066b9f8f07306206145d607d0ea640e84f426d",
+    "size": 3550,
+    "depends": "hive-3-6-0-hcatalog (= 4.0.1-1), lsb-base"
+  },
+  {
+    "package": "hive-3-6-0-hcatalog",
+    "version": "4.0.1-1",
+    "architecture": "all",
+    "path": "pool/hive-3-6-0-hcatalog_4.0.1-1_all.deb",
+    "sha256": "51702ba06ced09306e8b91e9d0f67a3322bfa2b64cbd902daa79b91e408473be",
+    "size": 387824,
+    "depends": "hadoop-3-6-0, hive-3-6-0, bigtop-utils (>= 0.7)"
+  },
+  {
+    "package": "hive-3-6-0-jdbc",
+    "version": "4.0.1-1",
+    "architecture": "all",
+    "path": "pool/hive-3-6-0-jdbc_4.0.1-1_all.deb",
+    "sha256": "5abc8bfe2ab7530d580f5dbdae24c8918e07d867d56032c48b22a468b3ef09df",
+    "size": 40981660,
+    "depends": "hadoop-3-6-0-client"
+  },
+  {
+    "package": "hive-3-6-0-metastore",
+    "version": "4.0.1-1",
+    "architecture": "all",
+    "path": "pool/hive-3-6-0-metastore_4.0.1-1_all.deb",
+    "sha256": "f5c988d4065b7d13c6734b99be828efaabf3e160990dc0197687ec3892c05d6b",
+    "size": 3622,
+    "depends": "hive-3-6-0 (= 4.0.1-1), lsb-base"
+  },
+  {
+    "package": "hive-3-6-0-server2",
+    "version": "4.0.1-1",
+    "architecture": "all",
+    "path": "pool/hive-3-6-0-server2_4.0.1-1_all.deb",
+    "sha256": "8cec92fd1c49da2162d530e139feef6f285c45acfa22a8707edfa408205067fa",
+    "size": 3622,
+    "depends": "hive-3-6-0 (= 4.0.1-1), lsb-base"
+  },
+  {
+    "package": "hive-3-6-0-webhcat-server",
+    "version": "4.0.1-1",
+    "architecture": "all",
+    "path": "pool/hive-3-6-0-webhcat-server_4.0.1-1_all.deb",
+    "sha256": "d55fb4d2d2735f2e029be5219b5febd4bec492dbee6dd5aed7d53be7bad9a948",
+    "size": 3500,
+    "depends": "hive-3-6-0-webhcat (= 4.0.1-1), lsb-base"
+  },
+  {
+    "package": "hive-3-6-0-webhcat",
+    "version": "4.0.1-1",
+    "architecture": "all",
+    "path": "pool/hive-3-6-0-webhcat_4.0.1-1_all.deb",
+    "sha256": "df71ca8bcbe5bdd95c15a45a4e33ca58c6802a3ee2e308df18c6377b73018329",
+    "size": 3501730,
+    "depends": "hive-3-6-0-hcatalog (= 4.0.1-1)"
+  },
+  {
+    "package": "hive-3-6-0",
+    "version": "4.0.1-1",
+    "architecture": "all",
+    "path": "pool/hive-3-6-0_4.0.1-1_all.deb",
+    "sha256": "be02b30e7dd60d6b99fbad9a554c0ddb5adcd6fa6a99875470dd394931831596",
+    "size": 332597318,
+    "depends": "adduser, hadoop-3-6-0-client, bigtop-utils (>= 0.7), zookeeper-3-6-0, hive-3-6-0-jdbc (= 4.0.1-1)"
+  },
+  {
+    "package": "phoenix-3-6-0",
+    "version": "5.3.0-1",
+    "architecture": "all",
+    "path": "pool/phoenix-3-6-0_5.3.0-1_all.deb",
+    "sha256": "af9c36f386c4d421d7db70a21621d5f3d1a8ffade1fec7529473c7eae940493b",
+    "size": 786060974,
+    "depends": "bigtop-utils (>= 0.7), adduser"
+  },
+  {
+    "package": "tez-3-6-0",
+    "version": "0.10.5-1",
+    "architecture": "all",
+    "path": "pool/tez-3-6-0_0.10.5-1_all.deb",
+    "sha256": "aa908ca37dce314b71e6b66cccd3ad094d507126a256f0808647669e0e008c24",
+    "size": 85979696,
+    "depends": "adduser, hadoop-3-6-0, hadoop-3-6-0-hdfs (>= 2.4.1), hadoop-3-6-0-yarn, hadoop-3-6-0-mapreduce, bigtop-utils (>= 0.7)"
+  },
+  {
+    "package": "flink-3-6-0-jobmanager",
+    "version": "1.20.1-1",
+    "architecture": "all",
+    "path": "pool/flink-3-6-0-jobmanager_1.20.1-1_all.deb",
+    "sha256": "d300579e7882858e9eb8c58e8aee25d778289b2d3392ec1b912f23330895c4b1",
+    "size": 4034,
+    "depends": "flink-3-6-0 (= 1.20.1-1), lsb-base"
+  },
+  {
+    "package": "flink-3-6-0-taskmanager",
+    "version": "1.20.1-1",
+    "architecture": "all",
+    "path": "pool/flink-3-6-0-taskmanager_1.20.1-1_all.deb",
+    "sha256": "12c3cb632fd22d0da1436363bd037099dd4b26d513aa4a4c3817b17084365c5d",
+    "size": 4006,
+    "depends": "flink-3-6-0 (= 1.20.1-1), lsb-base"
+  },
+  {
+    "package": "flink-3-6-0",
+    "version": "1.20.1-1",
+    "architecture": "all",
+    "path": "pool/flink-3-6-0_1.20.1-1_all.deb",
+    "sha256": "c48561300df7ce9fdbde6142e50ca524ffd6fb08f43a4cac6f7b7538d77aa146",
+    "size": 475806404,
+    "depends": "bigtop-utils (>= 0.7), adduser"
+  },
+  {
+    "package": "bigtop-select",
+    "version": "3.7.0-1+select1",
+    "architecture": "all",
+    "path": "pool/bigtop-select_3.7.0-1+select1_all.deb",
+    "sha256": "c2ad66c6c8dd30231fd93b95a7cec650cc7eafb2a8c899de5b4398085c9db95d",
+    "size": 7112,
+    "depends": "bash, python3"
+  },
+  {
+    "package": "bigtop-utils",
+    "version": "3.7.0-1",
+    "architecture": "all",
+    "path": "pool/bigtop-utils_3.7.0-1_all.deb",
+    "sha256": "370992d3e349372d974b4fab39fa8e6b276d4b5b6fd427c82ced3ce60a37962d",
+    "size": 4134,
+    "depends": ""
+  },
+  {
+    "package": "zookeeper-3-6-0-native",
+    "version": "3.8.4-1",
+    "architecture": "amd64",
+    "path": "pool/zookeeper-3-6-0-native_3.8.4-1_amd64.deb",
+    "sha256": "a27c49588991584a32d65235c295231688412d255969ffd7943ed16166201c93",
+    "size": 175256,
+    "depends": "zookeeper-3-6-0 (= 3.8.4-1), libc6 (>= 2.34), libsasl2-2 (>= 2.1.27+dfsg2), libssl3 (>= 3.0.0~~alpha1)"
+  },
+  {
+    "package": "zookeeper-3-6-0-rest",
+    "version": "3.8.4-1",
+    "architecture": "all",
+    "path": "pool/zookeeper-3-6-0-rest_3.8.4-1_all.deb",
+    "sha256": "4934d7d7d2860076768d9f3e53f556e5f73bf887b3fcd8e12f0831e8363cc894",
+    "size": 3464,
+    "depends": "zookeeper-3-6-0 (= 3.8.4-1), lsb-base"
+  },
+  {
+    "package": "zookeeper-3-6-0-server",
+    "version": "3.8.4-1",
+    "architecture": "all",
+    "path": "pool/zookeeper-3-6-0-server_3.8.4-1_all.deb",
+    "sha256": "33f9ca9461507d8ac546cfba2375a1d7aaf3426dec0bab09182beddd547316ba",
+    "size": 2834,
+    "depends": "zookeeper-3-6-0 (= 3.8.4-1)"
+  },
+  {
+    "package": "zookeeper-3-6-0",
+    "version": "3.8.4-1",
+    "architecture": "all",
+    "path": "pool/zookeeper-3-6-0_3.8.4-1_all.deb",
+    "sha256": "3aa2f0c9f5b1e6770ad007678da279d7ecf08670f76ef7b24a82087e34710842",
+    "size": 22533918,
+    "depends": "adduser, bigtop-utils (>= 0.7)"
+  },
+  {
+    "package": "hadoop-3-6-0-client",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-client_3.4.3-1+conf1_amd64.deb",
+    "sha256": "59e429fa40ac14a14fa21e3e1330b626d62db9c9bd9fd9aa091d4ef61ebd8050",
+    "size": 4776,
+    "depends": "hadoop-3-6-0 (= 3.4.3-1+conf1), hadoop-3-6-0-hdfs (= 3.4.3-1+conf1), hadoop-3-6-0-yarn (= 3.4.3-1+conf1), hadoop-3-6-0-mapreduce (= 3.4.3-1+conf1)"
+  },
+  {
+    "package": "hadoop-3-6-0-conf-pseudo",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-conf-pseudo_3.4.3-1+conf1_amd64.deb",
+    "sha256": "c17743e8b2044ba2953bf26fdc9a506dc1b40cc39b8411cfdf07da5892e3f316",
+    "size": 25220,
+    "depends": "hadoop-3-6-0 (= 3.4.3-1+conf1), hadoop-3-6-0-hdfs-namenode (= 3.4.3-1+conf1), hadoop-3-6-0-hdfs-datanode (= 3.4.3-1+conf1), hadoop-3-6-0-hdfs-secondarynamenode (= 3.4.3-1+conf1), hadoop-3-6-0-yarn-resourcemanager (= 3.4.3-1+conf1), hadoop-3-6-0-yarn-nodemanager (= 3.4.3-1+conf1), hadoop-3-6-0-mapreduce-historyserver (= 3.4.3-1+conf1)"
+  },
+  {
+    "package": "hadoop-3-6-0-doc",
+    "version": "3.4.3-1+conf1",
+    "architecture": "all",
+    "path": "pool/hadoop-3-6-0-doc_3.4.3-1+conf1_all.deb",
+    "sha256": "e8cb21c5a7472971aa3c3862bf722bf1b8b4607e4d8d11af1bdfe36c0c80fdae",
+    "size": 9829168,
+    "depends": ""
+  },
+  {
+    "package": "hadoop-3-6-0-hdfs-datanode",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-hdfs-datanode_3.4.3-1+conf1_amd64.deb",
+    "sha256": "adb3d1345687012d4520e40e98e4c36465b0c7755fad0b8f335044cbadb4d9ff",
+    "size": 4376,
+    "depends": "hadoop-3-6-0-hdfs (= 3.4.3-1+conf1)"
+  },
+  {
+    "package": "hadoop-3-6-0-hdfs-dfsrouter",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-hdfs-dfsrouter_3.4.3-1+conf1_amd64.deb",
+    "sha256": "f5754d9eba24a137bd659042cb7a51868a5bf317ee9ed3795c24a0119068f3ca",
+    "size": 4244,
+    "depends": "hadoop-3-6-0-hdfs (= 3.4.3-1+conf1)"
+  },
+  {
+    "package": "hadoop-3-6-0-hdfs-fuse",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-hdfs-fuse_3.4.3-1+conf1_amd64.deb",
+    "sha256": "80e102529df5e5b99345aef36f29abeb176fc2fca0ed5336a7b11fb28f4cc997",
+    "size": 22328,
+    "depends": "libc6 (>= 2.34), libfuse2 (>= 2.8), libhdfs0-3-6-0, hadoop-3-6-0-hdfs (= 3.4.3-1+conf1), hadoop-3-6-0-client (= 3.4.3-1+conf1), bigtop-utils (>= 0.7)"
+  },
+  {
+    "package": "hadoop-3-6-0-hdfs-journalnode",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-hdfs-journalnode_3.4.3-1+conf1_amd64.deb",
+    "sha256": "ed25a317b2f5fe6beeb3d2349713b1ebcbf5ec87fc6d5f2a6fab0e0dc16491cb",
+    "size": 4324,
+    "depends": "hadoop-3-6-0-hdfs (= 3.4.3-1+conf1)"
+  },
+  {
+    "package": "hadoop-3-6-0-hdfs-namenode",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-hdfs-namenode_3.4.3-1+conf1_amd64.deb",
+    "sha256": "88a4099344464de6c23c4cf3771f7cd9ba143444b1d9916070cf55dfd97db331",
+    "size": 4420,
+    "depends": "hadoop-3-6-0-hdfs (= 3.4.3-1+conf1)"
+  },
+  {
+    "package": "hadoop-3-6-0-hdfs-secondarynamenode",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-hdfs-secondarynamenode_3.4.3-1+conf1_amd64.deb",
+    "sha256": "fb8ed21badee200fab42f8276deee9dbb35819daeb4b7a1b448ff080ac1eba6a",
+    "size": 4312,
+    "depends": "hadoop-3-6-0-hdfs (= 3.4.3-1+conf1)"
+  },
+  {
+    "package": "hadoop-3-6-0-hdfs-zkfc",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-hdfs-zkfc_3.4.3-1+conf1_amd64.deb",
+    "sha256": "a6a17b89d6ace5f1780d41c93cae47734f0e5bdb1e9a41f2da416348acc04211",
+    "size": 4352,
+    "depends": "hadoop-3-6-0-hdfs (= 3.4.3-1+conf1)"
+  },
+  {
+    "package": "hadoop-3-6-0-hdfs",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-hdfs_3.4.3-1+conf1_amd64.deb",
+    "sha256": "2d388cffca43ebc5fe95e5e861b9f0fb45949c436684039dc25c486443841e71",
+    "size": 57363068,
+    "depends": "adduser, bigtop-utils (>= 0.7), bigtop-groovy, hadoop-3-6-0 (= 3.4.3-1+conf1), bigtop-jsvc"
+  },
+  {
+    "package": "hadoop-3-6-0-httpfs",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-httpfs_3.4.3-1+conf1_amd64.deb",
+    "sha256": "077da510bb9ebdb91efe73dc3a70d93de3c70ad6e56afd950ce4f3484a67fb00",
+    "size": 5848,
+    "depends": "hadoop-3-6-0-hdfs (= 3.4.3-1+conf1)"
+  },
+  {
+    "package": "hadoop-3-6-0-kms",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-kms_3.4.3-1+conf1_amd64.deb",
+    "sha256": "07d0912f711ca3090f1d76a4078dedb0bdcc3a182c07089d10e3e768ef5504d7",
+    "size": 6392,
+    "depends": "hadoop-3-6-0 (= 3.4.3-1+conf1), adduser"
+  },
+  {
+    "package": "hadoop-3-6-0-mapreduce-historyserver",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-mapreduce-historyserver_3.4.3-1+conf1_amd64.deb",
+    "sha256": "f2b2ef9f42c0e28223ac763771816a6782ba81f542cc0edad2fb2fdd21c948da",
+    "size": 4268,
+    "depends": "hadoop-3-6-0-mapreduce (= 3.4.3-1+conf1), hadoop-3-6-0-hdfs (= 3.4.3-1+conf1)"
+  },
+  {
+    "package": "hadoop-3-6-0-mapreduce",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-mapreduce_3.4.3-1+conf1_amd64.deb",
+    "sha256": "e474e6848a821d9b373accb8df56b54211d0f29195fb8f49fc0ee5ee4af9362b",
+    "size": 5029452,
+    "depends": "adduser, bigtop-utils (>= 0.7), hadoop-3-6-0-yarn (= 3.4.3-1+conf1)"
+  },
+  {
+    "package": "hadoop-3-6-0-yarn-nodemanager",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-yarn-nodemanager_3.4.3-1+conf1_amd64.deb",
+    "sha256": "4da94a83794b5511092437dbea67fe043268233a03e1b421a6fca0a8be0fe706",
+    "size": 4304,
+    "depends": "hadoop-3-6-0-yarn (= 3.4.3-1+conf1)"
+  },
+  {
+    "package": "hadoop-3-6-0-yarn-proxyserver",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-yarn-proxyserver_3.4.3-1+conf1_amd64.deb",
+    "sha256": "44af88ba10536cba48d10caf3d432c91269909d9e336326c04182b544ed79a0e",
+    "size": 4220,
+    "depends": "hadoop-3-6-0-yarn (= 3.4.3-1+conf1)"
+  },
+  {
+    "package": "hadoop-3-6-0-yarn-resourcemanager",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-yarn-resourcemanager_3.4.3-1+conf1_amd64.deb",
+    "sha256": "492e2d56547c5cfe11b575900d19ecc238da2fce622ce2b7944ba524ce7a0fe1",
+    "size": 4228,
+    "depends": "hadoop-3-6-0-yarn (= 3.4.3-1+conf1)"
+  },
+  {
+    "package": "hadoop-3-6-0-yarn-router",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-yarn-router_3.4.3-1+conf1_amd64.deb",
+    "sha256": "bf13693bf6fc248bbd6e056af1bb4e52ca310c34d4e22202e90c63154398bf44",
+    "size": 4196,
+    "depends": "hadoop-3-6-0-yarn (= 3.4.3-1+conf1)"
+  },
+  {
+    "package": "hadoop-3-6-0-yarn-timelineserver",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-yarn-timelineserver_3.4.3-1+conf1_amd64.deb",
+    "sha256": "1ecf0b36596a6ca034f73f100e766b301a3a9eb016acc8609be1b5a4103df43e",
+    "size": 4280,
+    "depends": "hadoop-3-6-0-yarn (= 3.4.3-1+conf1)"
+  },
+  {
+    "package": "hadoop-3-6-0-yarn",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0-yarn_3.4.3-1+conf1_amd64.deb",
+    "sha256": "d0308d36caa2fbb20d3a22ba915a84dfdeba9351f78042dc08ede90c4fcb2356",
+    "size": 52851584,
+    "depends": "libc6 (>= 2.34), libssl3 (>= 3.0.0~~alpha1), adduser, bigtop-utils (>= 0.7), hadoop-3-6-0 (= 3.4.3-1+conf1)"
+  },
+  {
+    "package": "hadoop-3-6-0",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/hadoop-3-6-0_3.4.3-1+conf1_amd64.deb",
+    "sha256": "d546d3dd59bbc8aca1b5c9cf308f9b2dd079c57f96a5845a30bc4318f0fdc8d4",
+    "size": 81297664,
+    "depends": "libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 5.2), zlib1g (>= 1:1.1.4), adduser, bigtop-utils (>= 0.7), zookeeper-3-6-0 (>= 3.4.0), psmisc, netcat-openbsd, libssl-dev"
+  },
+  {
+    "package": "libhdfs0-3-6-0-dev",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/libhdfs0-3-6-0-dev_3.4.3-1+conf1_amd64.deb",
+    "sha256": "38420f57242ee934336f63dec75b5a4ba0249de06b2759ea0b9663560f1cdd58",
+    "size": 11060,
+    "depends": "hadoop-3-6-0 (= 3.4.3-1+conf1), libhdfs0-3-6-0 (= 3.4.3-1+conf1)"
+  },
+  {
+    "package": "libhdfs0-3-6-0",
+    "version": "3.4.3-1+conf1",
+    "architecture": "amd64",
+    "path": "pool/libhdfs0-3-6-0_3.4.3-1+conf1_amd64.deb",
+    "sha256": "c4095bdf54a2af6b3950ca11cbfd5bfe09ff38f4895b70962a9d306d598cdb6a",
+    "size": 36520,
+    "depends": "hadoop-3-6-0 (= 3.4.3-1+conf1), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 9)"
+  },
+  {
+    "package": "libhdfspp-3-6-0-dev",
+    "version": "3.4.3-1",
+    "architecture": "amd64",
+    "path": "pool/libhdfspp-3-6-0-dev_3.4.3-1_amd64.deb",
+    "sha256": "8c5a29b6b008c8446a228da73f03c7a9313e2f7012e8f7db01fd05a8bc79016d",
+    "size": 16744,
+    "depends": "libhdfspp-3-6-0 (= 3.4.3-1)"
+  },
+  {
+    "package": "libhdfspp-3-6-0",
+    "version": "3.4.3-1",
+    "architecture": "amd64",
+    "path": "pool/libhdfspp-3-6-0_3.4.3-1_amd64.deb",
+    "sha256": "821d744abb34284010bd618baced610cac35f0cb0e6f631d452eb25896dcd96b",
+    "size": 1144592,
+    "depends": "libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libprotobuf23 (>= 3.12.4), libsasl2-2 (>= 2.1.27+dfsg2), libssl3 (>= 3.0.0~~alpha1), libstdc++6 (>= 11)"
+  },
+  {
+    "package": "livy-3-6-0",
+    "version": "0.9.0-1",
+    "architecture": "all",
+    "path": "pool/livy-3-6-0_0.9.0-1_all.deb",
+    "sha256": "055a55373048801fce66fb5f06fcef9f8713997a7866a8ea9afd31176c9ef003",
+    "size": 82599044,
+    "depends": "bigtop-utils (>= 0.7), adduser, lsb-base, procps"
+  },
+  {
+    "package": "ranger-3-6-0-admin",
+    "version": "2.8.0-1+ownership1",
+    "architecture": "all",
+    "path": "pool/ranger-3-6-0-admin_2.8.0-1+ownership1_all.deb",
+    "sha256": "0a4d18574c5740cb2e8b361589d07f1740f2783bcf0eaca0b8b535e2816880b0",
+    "size": 428524696,
+    "depends": "adduser, postgresql (>= 8.1), libpostgresql-jdbc-java, bigtop-utils (>= 0.7), psmisc"
+  },
+  {
+    "package": "ranger-3-6-0-atlas-plugin",
+    "version": "2.8.0-1",
+    "architecture": "all",
+    "path": "pool/ranger-3-6-0-atlas-plugin_2.8.0-1_all.deb",
+    "sha256": "7985e311cca3fc11c01597d4e9f735b700beb25c216e068c60fe616b9a117d2c",
+    "size": 76923662,
+    "depends": "adduser, bigtop-utils (>= 0.7)"
+  },
+  {
+    "package": "ranger-3-6-0-elasticsearch-plugin",
+    "version": "2.8.0-1",
+    "architecture": "all",
+    "path": "pool/ranger-3-6-0-elasticsearch-plugin_2.8.0-1_all.deb",
+    "sha256": "202ebf2288f469c67dbf540674efa8d8d72b65ace225b18267cc195698762a56",
+    "size": 1440646,
+    "depends": "adduser, bigtop-utils (>= 0.7)"
+  },
+  {
+    "package": "ranger-3-6-0-hbase-plugin",
+    "version": "2.8.0-1+jersey1",
+    "architecture": "all",
+    "path": "pool/ranger-3-6-0-hbase-plugin_2.8.0-1+jersey1_all.deb",
+    "sha256": "419832439b84be4275bad62e894148c44aae79a49208e1fae7aa4f3652a25179",
+    "size": 74375312,
+    "depends": "adduser, bigtop-utils (>= 0.7)"
+  },
+  {
+    "package": "ranger-3-6-0-hdfs-plugin",
+    "version": "2.8.0-1",
+    "architecture": "all",
+    "path": "pool/ranger-3-6-0-hdfs-plugin_2.8.0-1_all.deb",
+    "sha256": "0f1f50376d575aa994bf020951838c866539409cd80ffaf1b192423be791122b",
+    "size": 71649512,
+    "depends": "adduser, bigtop-utils (>= 0.7), ranger-3-6-0 (= 2.8.0-1)"
+  },
+  {
+    "package": "ranger-3-6-0-hive-plugin",
+    "version": "2.8.0-1",
+    "architecture": "all",
+    "path": "pool/ranger-3-6-0-hive-plugin_2.8.0-1_all.deb",
+    "sha256": "56f3a59d47fc312385330b7ac7bf73649c154372229009bb6d8a063d4dd92798",
+    "size": 68741240,
+    "depends": "adduser, bigtop-utils (>= 0.7)"
+  },
+  {
+    "package": "ranger-3-6-0-kafka-plugin",
+    "version": "2.8.0-1",
+    "architecture": "all",
+    "path": "pool/ranger-3-6-0-kafka-plugin_2.8.0-1_all.deb",
+    "sha256": "0581cd1f4db3ee03a1246d1455c51e00c6edb4467bae80dd1ca25b604c7c0f79",
+    "size": 176070036,
+    "depends": "adduser, bigtop-utils (>= 0.7)"
+  },
+  {
+    "package": "ranger-3-6-0-kms",
+    "version": "2.8.0-1+jaxb2",
+    "architecture": "all",
+    "path": "pool/ranger-3-6-0-kms_2.8.0-1+jaxb2_all.deb",
+    "sha256": "e1de5e9bb3b8d3c4a68e4885dd73e67bdba2e242303fa8279af675555ff19653",
+    "size": 279521376,
+    "depends": "adduser, bigtop-utils (>= 0.7), psmisc"
+  },
+  {
+    "package": "ranger-3-6-0-knox-plugin",
+    "version": "2.8.0-1",
+    "architecture": "all",
+    "path": "pool/ranger-3-6-0-knox-plugin_2.8.0-1_all.deb",
+    "sha256": "f5326d0703fd163e887fb3d6f623dab8ca5ba9afe727ebfa904694f02969eedb",
+    "size": 165174812,
+    "depends": "adduser, bigtop-utils (>= 0.7)"
+  },
+  {
+    "package": "ranger-3-6-0-kylin-plugin",
+    "version": "2.8.0-1",
+    "architecture": "all",
+    "path": "pool/ranger-3-6-0-kylin-plugin_2.8.0-1_all.deb",
+    "sha256": "742ca87da6570f4568b87eaa11939544865243198aa21671a5bc3b29224ca446",
+    "size": 68976284,
+    "depends": "adduser, bigtop-utils (>= 0.7)"
+  },
+  {
+    "package": "ranger-3-6-0-presto-plugin",
+    "version": "2.8.0-1",
+    "architecture": "all",
+    "path": "pool/ranger-3-6-0-presto-plugin_2.8.0-1_all.deb",
+    "sha256": "ef0eebdbf34d50b0cad00823f78a7214308538d3a9d5a1040be354c9edaf5b24",
+    "size": 178908820,
+    "depends": "adduser, bigtop-utils (>= 0.7)"
+  },
+  {
+    "package": "ranger-3-6-0-solr-plugin",
+    "version": "2.8.0-1",
+    "architecture": "all",
+    "path": "pool/ranger-3-6-0-solr-plugin_2.8.0-1_all.deb",
+    "sha256": "581fef2cfeb17a3c5b44e08d845c66b2b8b00e5f609f7820ee5bf4ba08dad87a",
+    "size": 353986164,
+    "depends": "adduser, bigtop-utils (>= 0.7)"
+  },
+  {
+    "package": "ranger-3-6-0-sqoop-plugin",
+    "version": "2.8.0-1",
+    "architecture": "all",
+    "path": "pool/ranger-3-6-0-sqoop-plugin_2.8.0-1_all.deb",
+    "sha256": "e692cb3d50e816fc665a6fd96fc283b02e2b07bbd3fbc046d683e7cce418bd62",
+    "size": 69043772,
+    "depends": "adduser, bigtop-utils (>= 0.7)"
+  },
+  {
+    "package": "ranger-3-6-0-storm-plugin",
+    "version": "2.8.0-1",
+    "architecture": "all",
+    "path": "pool/ranger-3-6-0-storm-plugin_2.8.0-1_all.deb",
+    "sha256": "1ce769b223f926e0b5a3307acbb50fa84bb55ac8a934e059b1c79e7cb37363bd",
+    "size": 170336392,
+    "depends": "adduser, bigtop-utils (>= 0.7)"
+  },
+  {
+    "package": "ranger-3-6-0-tagsync",
+    "version": "2.8.0-1+ownership1",
+    "architecture": "all",
+    "path": "pool/ranger-3-6-0-tagsync_2.8.0-1+ownership1_all.deb",
+    "sha256": "d8be9173f506305900b8d6eba644acf1722ca8c3ebf889ebdca111feed4ae34a",
+    "size": 76261784,
+    "depends": "adduser, bigtop-utils (>= 0.7), psmisc"
+  },
+  {
+    "package": "ranger-3-6-0-usersync",
+    "version": "2.8.0-1+ownership1",
+    "architecture": "all",
+    "path": "pool/ranger-3-6-0-usersync_2.8.0-1+ownership1_all.deb",
+    "sha256": "5ced44fd8a5136df62cca397646826c7d0b26df4ff2496dd7f72d67efbbeb3cf",
+    "size": 65191888,
+    "depends": "adduser, bigtop-utils (>= 0.7), psmisc"
+  },
+  {
+    "package": "ranger-3-6-0-yarn-plugin",
+    "version": "2.8.0-1",
+    "architecture": "all",
+    "path": "pool/ranger-3-6-0-yarn-plugin_2.8.0-1_all.deb",
+    "sha256": "37eab11505e902bd9c9e1e4148e6d99f48b30e640986916ed32da9d6d16d3f49",
+    "size": 70300280,
+    "depends": "adduser, bigtop-utils (>= 0.7), ranger-3-6-0 (= 2.8.0-1)"
+  },
+  {
+    "package": "ranger-3-6-0",
+    "version": "2.8.0-1",
+    "architecture": "all",
+    "path": "pool/ranger-3-6-0_2.8.0-1_all.deb",
+    "sha256": "fc9a18750afad2c7c475799ee2799af69f97b7a4410126cc23d4ddcbdcd12359",
+    "size": 15582,
+    "depends": "adduser, bigtop-utils (>= 0.7), psmisc"
+  },
+  {
+    "package": "solr-3-6-0-doc",
+    "version": "8.11.4-1+conf1",
+    "architecture": "all",
+    "path": "pool/solr-3-6-0-doc_8.11.4-1+conf1_all.deb",
+    "sha256": "1a932036efa51331403c936e80f9e868accff12051eda01f0d4681051736e27e",
+    "size": 5340732,
+    "depends": ""
+  },
+  {
+    "package": "solr-3-6-0-server",
+    "version": "8.11.4-1+conf1",
+    "architecture": "all",
+    "path": "pool/solr-3-6-0-server_8.11.4-1+conf1_all.deb",
+    "sha256": "b77caf7104cecb5fce456845e75e25ac0f9ea227ef6becc75c7f9b07fcd8296a",
+    "size": 3616,
+    "depends": "solr-3-6-0 (= 8.11.4-1+conf1), lsb-base"
+  },
+  {
+    "package": "solr-3-6-0",
+    "version": "8.11.4-1+conf1",
+    "architecture": "all",
+    "path": "pool/solr-3-6-0_8.11.4-1+conf1_all.deb",
+    "sha256": "ae3e02ce8e14d1cf37228413b2d77f96722b83f539c97519ad286e2e32805615",
+    "size": 217393272,
+    "depends": "bigtop-utils (>= 0.7), adduser, curl"
+  },
+  {
+    "package": "spark-3-6-0-core",
+    "version": "3.5.8-1",
+    "architecture": "all",
+    "path": "pool/spark-3-6-0-core_3.5.8-1_all.deb",
+    "sha256": "a74aa4c956d52a59ec319e80ce57eef86bc9bf2c448cc6c894fa15e2f131fe91",
+    "size": 252544542,
+    "depends": "adduser, bigtop-utils (>= 0.7), hadoop-3-6-0-client, hadoop-3-6-0-yarn"
+  },
+  {
+    "package": "spark-3-6-0-datanucleus",
+    "version": "3.5.8-1",
+    "architecture": "all",
+    "path": "pool/spark-3-6-0-datanucleus_3.5.8-1_all.deb",
+    "sha256": "3e526aae36e5523aecfd96251bf7c7f04422c858c6afffc52bbe94105e377a00",
+    "size": 3971290,
+    "depends": ""
+  },
+  {
+    "package": "spark-3-6-0-external",
+    "version": "3.5.8-1",
+    "architecture": "all",
+    "path": "pool/spark-3-6-0-external_3.5.8-1_all.deb",
+    "sha256": "8bafef6d86f3183e73f980ce9af3dcca3e2f436286d36d53e62a3d10db2cad73",
+    "size": 1324,
+    "depends": ""
+  },
+  {
+    "package": "spark-3-6-0-history-server",
+    "version": "3.5.8-1",
+    "architecture": "all",
+    "path": "pool/spark-3-6-0-history-server_3.5.8-1_all.deb",
+    "sha256": "aa82616da1ede2dd0d29242b746dfd1d193259a6bec620efa14a55ca9d8ad837",
+    "size": 3414,
+    "depends": "lsb-base, procps, spark-3-6-0-core (= 3.5.8-1)"
+  },
+  {
+    "package": "spark-3-6-0-master",
+    "version": "3.5.8-1",
+    "architecture": "all",
+    "path": "pool/spark-3-6-0-master_3.5.8-1_all.deb",
+    "sha256": "5408da42132d1069c80b2dc60aaa4ac40967ee5ad1edddb80b5f8c082325e6d4",
+    "size": 3450,
+    "depends": "lsb-base, procps, spark-3-6-0-core (= 3.5.8-1)"
+  },
+  {
+    "package": "spark-3-6-0-python",
+    "version": "3.5.8-1",
+    "architecture": "all",
+    "path": "pool/spark-3-6-0-python_3.5.8-1_all.deb",
+    "sha256": "77d651a6373293db4741d03f2f8db37716609c9a026813cac1ded11c317bcf65",
+    "size": 4513934,
+    "depends": "python3, spark-3-6-0-core (= 3.5.8-1)"
+  },
+  {
+    "package": "spark-3-6-0-sparkr",
+    "version": "3.5.8-1",
+    "architecture": "all",
+    "path": "pool/spark-3-6-0-sparkr_3.5.8-1_all.deb",
+    "sha256": "176a824dfad1c083d5443a25fab11f9feaf8b2a47051e1527cf8ea6c6e662348",
+    "size": 2474426,
+    "depends": "spark-3-6-0-core (= 3.5.8-1), r-base"
+  },
+  {
+    "package": "spark-3-6-0-thriftserver",
+    "version": "3.5.8-1",
+    "architecture": "all",
+    "path": "pool/spark-3-6-0-thriftserver_3.5.8-1_all.deb",
+    "sha256": "3ece306664afb714ea65bb139f895b6851c690c08b62128d57e7dc8a7f974449",
+    "size": 3458,
+    "depends": "lsb-base, procps, spark-3-6-0-core (= 3.5.8-1)"
+  },
+  {
+    "package": "spark-3-6-0-worker",
+    "version": "3.5.8-1",
+    "architecture": "all",
+    "path": "pool/spark-3-6-0-worker_3.5.8-1_all.deb",
+    "sha256": "643357d72ebabf00db7399ca09be94ffcf83d7fa19301c21959688dc0a59be75",
+    "size": 3418,
+    "depends": "lsb-base, procps, spark-3-6-0-core (= 3.5.8-1)"
+  },
+  {
+    "package": "spark-3-6-0-yarn-shuffle",
+    "version": "3.5.8-1",
+    "architecture": "all",
+    "path": "pool/spark-3-6-0-yarn-shuffle_3.5.8-1_all.deb",
+    "sha256": "2050d47c47c4b2d92e382c33986d8ba0aa3cf55ea71af416748047c6ac693fa3",
+    "size": 75534744,
+    "depends": ""
+  },
+  {
+    "package": "kafka-3-6-0-server",
+    "version": "3.4.1-1+conf1",
+    "architecture": "all",
+    "path": "pool/kafka-3-6-0-server_3.4.1-1+conf1_all.deb",
+    "sha256": "f1bc5cf0266ec1c55cd44d6cae44b50f8794fc2a3a5c3d95849815eefcb6d0f0",
+    "size": 4072,
+    "depends": "kafka-3-6-0 (= 3.4.1-1+conf1), lsb-base"
+  },
+  {
+    "package": "kafka-3-6-0",
+    "version": "3.4.1-1+conf1",
+    "architecture": "all",
+    "path": "pool/kafka-3-6-0_3.4.1-1+conf1_all.deb",
+    "sha256": "42259513f6bc1ad3b183965c3fcc7abfe285feb46e0a8384e01d9acc58101570",
+    "size": 104768904,
+    "depends": "zookeeper-3-6-0, bigtop-utils (>= 0.7), adduser"
+  },
+  {
+    "package": "zeppelin-3-6-0",
+    "version": "0.11.2-1",
+    "architecture": "all",
+    "path": "pool/zeppelin-3-6-0_0.11.2-1_all.deb",
+    "sha256": "b237a83f1d7ccd15112f2425ea120a9c812288ab60555d5724ff7374653c92b2",
+    "size": 574151606,
+    "depends": "adduser, bigtop-utils (>= 0.8), hadoop-3-6-0-client, spark-3-6-0-core (>= 1.5), spark-3-6-0-python (>= 1.5), lsb-base, procps"
+  }
+]

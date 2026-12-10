@@ -1,0 +1,26 @@
+allprojects {
+  repositories { mavenCentral() }
+  configurations.all {
+    resolutionStrategy.dependencySubstitution {
+      substitute module('org.apache.bigtop.itest:itest-common:1.0.0') with project(':itest-common')
+    }
+  }
+  tasks.withType(Test) {
+    maxHeapSize = '1024m'
+    testLogging { events 'passed', 'failed', 'skipped'; exceptionFormat 'short' }
+  }
+}
+gradle.projectsEvaluated {
+  rootProject.tasks.create('stageSmokeRuntime') {
+    dependsOn ':itest-common:jar', ':bigtop-tests:smoke-tests:logger-test-config:jar'
+    doLast {
+      ['zookeeper','hdfs','yarn','mapreduce','hbase','hive','spark','tez','kafka','flink','solr','livy','phoenix','alluxio','zeppelin','ranger'].each { component ->
+        def p = rootProject.project(':bigtop-tests:smoke-tests:' + component)
+        rootProject.copy {
+          from p.configurations.testRuntimeClasspath
+          into rootProject.file('.tmp/smoke-runtime/' + component)
+        }
+      }
+    }
+  }
+}

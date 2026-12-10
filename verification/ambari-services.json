@@ -1,0 +1,149 @@
+{
+  "href": "http://127.0.0.1:18088/api/v1/clusters/ubuntu22/services?fields=ServiceInfo/service_name,ServiceInfo/state,ServiceInfo/maintenance_state",
+  "items": [
+    {
+      "href": "http://127.0.0.1:18088/api/v1/clusters/ubuntu22/services/ALLUXIO",
+      "ServiceInfo": {
+        "cluster_name": "ubuntu22",
+        "maintenance_state": "OFF",
+        "service_name": "ALLUXIO",
+        "state": "STARTED"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18088/api/v1/clusters/ubuntu22/services/FLINK",
+      "ServiceInfo": {
+        "cluster_name": "ubuntu22",
+        "maintenance_state": "OFF",
+        "service_name": "FLINK",
+        "state": "STARTED"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18088/api/v1/clusters/ubuntu22/services/HBASE",
+      "ServiceInfo": {
+        "cluster_name": "ubuntu22",
+        "maintenance_state": "OFF",
+        "service_name": "HBASE",
+        "state": "STARTED"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18088/api/v1/clusters/ubuntu22/services/HDFS",
+      "ServiceInfo": {
+        "cluster_name": "ubuntu22",
+        "maintenance_state": "OFF",
+        "service_name": "HDFS",
+        "state": "STARTED"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18088/api/v1/clusters/ubuntu22/services/HIVE",
+      "ServiceInfo": {
+        "cluster_name": "ubuntu22",
+        "maintenance_state": "OFF",
+        "service_name": "HIVE",
+        "state": "STARTED"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18088/api/v1/clusters/ubuntu22/services/KAFKA",
+      "ServiceInfo": {
+        "cluster_name": "ubuntu22",
+        "maintenance_state": "OFF",
+        "service_name": "KAFKA",
+        "state": "STARTED"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18088/api/v1/clusters/ubuntu22/services/LIVY",
+      "ServiceInfo": {
+        "cluster_name": "ubuntu22",
+        "maintenance_state": "OFF",
+        "service_name": "LIVY",
+        "state": "STARTED"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18088/api/v1/clusters/ubuntu22/services/MAPREDUCE2",
+      "ServiceInfo": {
+        "cluster_name": "ubuntu22",
+        "maintenance_state": "OFF",
+        "service_name": "MAPREDUCE2",
+        "state": "STARTED"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18088/api/v1/clusters/ubuntu22/services/RANGER",
+      "ServiceInfo": {
+        "cluster_name": "ubuntu22",
+        "maintenance_state": "OFF",
+        "service_name": "RANGER",
+        "state": "STARTED"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18088/api/v1/clusters/ubuntu22/services/RANGER_KMS",
+      "ServiceInfo": {
+        "cluster_name": "ubuntu22",
+        "maintenance_state": "OFF",
+        "service_name": "RANGER_KMS",
+        "state": "STARTED"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18088/api/v1/clusters/ubuntu22/services/SOLR",
+      "ServiceInfo": {
+        "cluster_name": "ubuntu22",
+        "maintenance_state": "OFF",
+        "service_name": "SOLR",
+        "state": "STARTED"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18088/api/v1/clusters/ubuntu22/services/SPARK",
+      "ServiceInfo": {
+        "cluster_name": "ubuntu22",
+        "maintenance_state": "OFF",
+        "service_name": "SPARK",
+        "state": "STARTED"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18088/api/v1/clusters/ubuntu22/services/TEZ",
+      "ServiceInfo": {
+        "cluster_name": "ubuntu22",
+        "maintenance_state": "OFF",
+        "service_name": "TEZ",
+        "state": "INSTALLED"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18088/api/v1/clusters/ubuntu22/services/YARN",
+      "ServiceInfo": {
+        "cluster_name": "ubuntu22",
+        "maintenance_state": "OFF",
+        "service_name": "YARN",
+        "state": "STARTED"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18088/api/v1/clusters/ubuntu22/services/ZEPPELIN",
+      "ServiceInfo": {
+        "cluster_name": "ubuntu22",
+        "maintenance_state": "OFF",
+        "service_name": "ZEPPELIN",
+        "state": "STARTED"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18088/api/v1/clusters/ubuntu22/services/ZOOKEEPER",
+      "ServiceInfo": {
+        "cluster_name": "ubuntu22",
+        "maintenance_state": "OFF",
+        "service_name": "ZOOKEEPER",
+        "state": "STARTED"
+      }
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "components": [
+    {
+      "component": "bigtop-utils",
+      "classic_render": "PASS",
+      "versioned_render": "PASS",
+      "classic_binary": "source build + clean install",
+      "classic_names_match_master": true,
+      "versioned_binary_packages": 1,
+      "versioned_artifact_hashes": "PASS"
+    },
+    {
+      "component": "bigtop-select",
+      "classic_render": "PASS",
+      "versioned_render": "PASS",
+      "classic_binary": "source build + clean install",
+      "classic_names_match_master": true,
+      "versioned_binary_packages": 1,
+      "versioned_artifact_hashes": "PASS"
+    },
+    {
+      "component": "bigtop-groovy",
+      "classic_render": "PASS",
+      "versioned_render": "PASS",
+      "classic_binary": "source build + clean install",
+      "classic_names_match_master": true,
+      "versioned_binary_packages": 1,
+      "versioned_artifact_hashes": "PASS"
+    },
+    {
+      "component": "bigtop-jsvc",
+      "classic_render": "PASS",
+      "versioned_render": "PASS",
+      "classic_binary": "not rebuilt",
+      "classic_names_match_master": true,
+      "versioned_binary_packages": 1,
+      "versioned_artifact_hashes": "PASS"
+    },
+    {
+      "component": "zookeeper",
+      "classic_render": "PASS",
+      "versioned_render": "PASS",
+      "classic_binary": "source build + clean install",
+      "classic_names_match_master": true,
+      "versioned_binary_packages": 4,
+      "versioned_artifact_hashes": "PASS"
+    },
+    {
+      "component": "hadoop",
+      "classic_render": "PASS",
+      "versioned_render": "PASS",
+      "classic_binary": "4 dependency DEBs repackaged + installed",
+      "classic_names_match_master": true,
+      "versioned_binary_packages": 22,
+      "versioned_artifact_hashes": "PASS"
+    },
+    {
+      "component": "hbase",
+      "classic_render": "PASS",
+      "versioned_render": "PASS",
+      "classic_binary": "not rebuilt",
+      "classic_names_match_master": true,
+      "versioned_binary_packages": 6,
+      "versioned_artifact_hashes": "PASS"
+    },
+    {
+      "component": "hive",
+      "classic_render": "PASS",
+      "versioned_render": "PASS",
+      "classic_binary": "not rebuilt",
+      "classic_names_match_master": true,
+      "versioned_binary_packages": 9,
+      "versioned_artifact_hashes": "PASS"
+    },
+    {
+      "component": "tez",
+      "classic_render": "PASS",
+      "versioned_render": "PASS",
+      "classic_binary": "source build + clean install",
+      "classic_names_match_master": true,
+      "versioned_binary_packages": 1,
+      "versioned_artifact_hashes": "PASS"
+    },
+    {
+      "component": "phoenix",
+      "classic_render": "PASS",
+      "versioned_render": "PASS",
+      "classic_binary": "not rebuilt",
+      "classic_names_match_master": true,
+      "versioned_binary_packages": 1,
+      "versioned_artifact_hashes": "PASS"
+    },
+    {
+      "component": "spark",
+      "classic_render": "PASS",
+      "versioned_render": "PASS",
+      "classic_binary": "not rebuilt",
+      "classic_names_match_master": true,
+      "versioned_binary_packages": 10,
+      "versioned_artifact_hashes": "PASS"
+    },
+    {
+      "component": "flink",
+      "classic_render": "PASS",
+      "versioned_render": "PASS",
+      "classic_binary": "not rebuilt",
+      "classic_names_match_master": true,
+      "versioned_binary_packages": 3,
+      "versioned_artifact_hashes": "PASS"
+    },
+    {
+      "component": "kafka",
+      "classic_render": "PASS",
+      "versioned_render": "PASS",
+      "classic_binary": "not rebuilt",
+      "classic_names_match_master": true,
+      "versioned_binary_packages": 2,
+      "versioned_artifact_hashes": "PASS"
+    },
+    {
+      "component": "solr",
+      "classic_render": "PASS",
+      "versioned_render": "PASS",
+      "classic_binary": "not rebuilt",
+      "classic_names_match_master": true,
+      "versioned_binary_packages": 3,
+      "versioned_artifact_hashes": "PASS"
+    },
+    {
+      "component": "livy",
+      "classic_render": "PASS",
+      "versioned_render": "PASS",
+      "classic_binary": "not rebuilt",
+      "classic_names_match_master": true,
+      "versioned_binary_packages": 1,
+      "versioned_artifact_hashes": "PASS"
+    },
+    {
+      "component": "ranger",
+      "classic_render": "PASS",
+      "versioned_render": "PASS",
+      "classic_binary": "not rebuilt",
+      "classic_names_match_master": true,
+      "versioned_binary_packages": 18,
+      "versioned_artifact_hashes": "PASS"
+    },
+    {
+      "component": "zeppelin",
+      "classic_render": "PASS",
+      "versioned_render": "PASS",
+      "classic_binary": "not rebuilt",
+      "classic_names_match_master": true,
+      "versioned_binary_packages": 1,
+      "versioned_artifact_hashes": "PASS"
+    },
+    {
+      "component": "alluxio",
+      "classic_render": "PASS",
+      "versioned_render": "PASS",
+      "classic_binary": "not rebuilt",
+      "classic_names_match_master": true,
+      "versioned_binary_packages": 1,
+      "versioned_artifact_hashes": "PASS"
+    }
+  ],
+  "classic_source_built_components": 5,
+  "classic_source_built_binary_packages": 8,
+  "classic_packages": [
+    {
+      "component": "bigtop-select",
+      "package": "bigtop-select",
+      "depends": "bash, python3",
+      "path": "/jialiangc/bigdata/prjs/bigtop-pr-ubuntu-deb/output/bigtop-select/bigtop-select_3.7.0-1_all.deb",
+      "sha256": "40ec0c3850102eac6a177ecb8d36faf19b5b74c82a8f608c8be3877a222d7827",
+      "source_build": true
+    },
+    {
+      "component": "zookeeper",
+      "package": "zookeeper-native",
+      "depends": "zookeeper (= 3.8.4-1), libc6 (>= 2.34), libsasl2-2 (>= 2.1.27+dfsg2), libssl3 (>= 3.0.0~~alpha1)",
+      "path": "/jialiangc/bigdata/prjs/bigtop-pr-ubuntu-deb/output/zookeeper/zookeeper-native_3.8.4-1_amd64.deb",
+      "sha256": "c64fd1ba1d625bce2d9f75611d37c4250ec3f7ecbd02566be52069f70ada97c9",
+      "source_build": true
+    },
+    {
+      "component": "zookeeper",
+      "package": "zookeeper-rest",
+      "depends": "zookeeper (= 3.8.4-1), lsb-base",
+      "path": "/jialiangc/bigdata/prjs/bigtop-pr-ubuntu-deb/output/zookeeper/zookeeper-rest_3.8.4-1_all.deb",
+      "sha256": "e31761c5e72508d9e202c899331c16cee46f7e556fcd1687f50484cc53564be0",
+      "source_build": true
+    },
+    {
+      "component": "zookeeper",
+      "package": "zookeeper-server",
+      "depends": "zookeeper (= 3.8.4-1)",
+      "path": "/jialiangc/bigdata/prjs/bigtop-pr-ubuntu-deb/output/zookeeper/zookeeper-server_3.8.4-1_all.deb",
+      "sha256": "62fff009ec7b06555d5a393df0e1634b791ffa505d299d37507eaa6aca3c6864",
+      "source_build": true
+    },
+    {
+      "component": "zookeeper",
+      "package": "zookeeper",
+      "depends": "adduser, bigtop-utils (>= 0.7)",
+      "path": "/jialiangc/bigdata/prjs/bigtop-pr-ubuntu-deb/output/zookeeper/zookeeper_3.8.4-1_all.deb",
+      "sha256": "a011dfe1d3d23d6484aa1edefeb8c75cfdc41b952b8036b0daf6fadc14bb582e",
+      "source_build": true
+    },
+    {
+      "component": "bigtop-utils",
+      "package": "bigtop-utils",
+      "depends": "",
+      "path": "/jialiangc/bigdata/prjs/bigtop-pr-ubuntu-deb/output/bigtop-utils/bigtop-utils_3.7.0-1_all.deb",
+      "sha256": "df6153a68c521b01752af48a719643fce5b833825acb0aed774ddd2b07cb05ff",
+      "source_build": true
+    },
+    {
+      "component": "bigtop-groovy",
+      "package": "bigtop-groovy",
+      "depends": "bigtop-utils (>= 0.7)",
+      "path": "/jialiangc/bigdata/prjs/bigtop-pr-ubuntu-deb/output/bigtop-groovy/bigtop-groovy_3.0.25-1_all.deb",
+      "sha256": "4def8c86e8cf5d16fcf2ceb57fe94d0a264d30891e0df8b975eb333b3f9843df",
+      "source_build": true
+    },
+    {
+      "component": "tez",
+      "package": "tez",
+      "depends": "adduser, hadoop, hadoop-hdfs (>= 2.4.1), hadoop-yarn, hadoop-mapreduce, bigtop-utils (>= 0.7)",
+      "path": "/jialiangc/bigdata/prjs/bigtop-pr-ubuntu-deb/output/tez/tez_0.10.5-1_all.deb",
+      "sha256": "f40a05f624efac4a25d5a9ad4e53200ab089a7e48c3e963bb3cb635d69c3e4f9",
+      "source_build": true
+    }
+  ],
+  "classic_control_names_match_master": true,
+  "versioned_components": 18,
+  "versioned_binary_packages": 90,
+  "versioned_inventory": "/jialiangc/bigdata/ubuntu22-deb-workspace/ubuntu22-deb/repositories/ubuntu22-full-20261209-r1/inventory.json",
+  "static_components_per_mode": 18,
+  "static_binary_packages_per_mode": 90
+}

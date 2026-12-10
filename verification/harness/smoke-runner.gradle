@@ -1,0 +1,30 @@
+apply plugin: 'java'
+def components = ['zookeeper','hdfs','yarn','mapreduce','hbase','hive','spark','tez','kafka','flink','solr','livy','phoenix','alluxio','zeppelin','ranger']
+components.each { component ->
+  task("${component}Smoke", type: Test) {
+    def source = file("/opt/bigtop-pr-tests/bigtop-tests/smoke-tests/$component")
+    testClassesDirs = files("$source/build/classes/java/test", "$source/build/classes/groovy/test")
+    classpath = files(testClassesDirs, "$source/build/resources/test", "$source/build/classes/java/main", "$source/build/classes/groovy/main", "$source/build/resources/main") + fileTree("/opt/bigtop-pr-tests/smoke-runtime/$component") {
+      include '*.jar'
+      if (component in ['mapreduce','hbase']) exclude 'junit-4.13.2.jar'
+    }
+    if (component in ['mapreduce','hbase']) classpath += files('/opt/bigtop-pr-tests/junit-4.11.jar')
+    classpath += files([System.getenv('HADOOP_CONF_DIR'), System.getenv('HBASE_CONF_DIR')].findAll { it })
+    workingDir = source
+    maxHeapSize = '1024m'
+    environment 'BIGTOP_HOME', '/opt/bigtop-pr-tests'
+    systemProperties System.properties
+    if (component == 'hdfs') {
+      systemProperty 'test.cache.data', "$source/build/resources/test/clitest_data/"
+      systemProperty 'test.resources.dir', "$source/build/resources/test/"
+      systemProperty 'hcfs.root.username', 'hdfs'
+    }
+    if (component == 'solr') systemProperty 'org.apache.bigtop.itest.solr_url', 'http://localhost:8983/solr/smoke'
+    reports.html.destination = file("build/reports/$component")
+    testLogging { events 'passed','failed','skipped'; exceptionFormat 'short' }
+  }
+}
+task smokeReport(type: TestReport) {
+  destinationDir = file('build/reports/tests/test')
+  reportOn tasks.withType(Test).matching { it.name.endsWith('Smoke') }
+}
