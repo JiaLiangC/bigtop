@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/JiaLiangC/bigtop/pr-screenshots-bigtop-ubuntu-deb/01-bigtop-built-in-smoke-report.png",
+    "http_status": 200,
+    "sha256": "b292eb950523bfc12b574e6c6cb3494f268ca4f37e74cdae5748c0576d347ecc",
+    "width": 1440,
+    "height": 960,
+    "unique_colors": 3999,
+    "visually_reviewed": true,
+    "file": "01-bigtop-built-in-smoke-report.png"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/JiaLiangC/bigtop/pr-screenshots-bigtop-ubuntu-deb/02-classic-vs-versioned-deb.png",
+    "http_status": 200,
+    "sha256": "290a146125295b7ea371b333fd21d675d2ec2ad171aaf1d178b247010d676bbe",
+    "width": 1440,
+    "height": 960,
+    "unique_colors": 10725,
+    "visually_reviewed": true,
+    "file": "02-classic-vs-versioned-deb.png"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/JiaLiangC/bigtop/pr-screenshots-bigtop-ubuntu-deb/03-ambari-ubuntu22-dashboard.png",
+    "http_status": 200,
+    "sha256": "ea58839ecd5cfa551f7becaa54a84003b5cb1d6f33f5d916b54bc1d7a85d497d",
+    "width": 1440,
+    "height": 960,
+    "unique_colors": 6997,
+    "visually_reviewed": true,
+    "file": "03-ambari-ubuntu22-dashboard.png"
+  }
+]

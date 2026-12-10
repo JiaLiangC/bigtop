@@ -2,6 +2,10 @@
 
 This branch contains review evidence for Ubuntu/Debian versioned DEB packaging. Its images and archives are separate from the source pull request.
 
+Upstream pull request: https://github.com/apache/bigtop/pull/1426
+
+ASF issue: https://issues.apache.org/jira/browse/BIGTOP-4566
+
 ## Results
 
 * Source commit: `ab0fe38`, based on upstream `b588172d7526bcb8606e584cff6d1040a86c8b27`.
